@@ -15,7 +15,7 @@ I'm based in Kadi, Gujarat, India. I build scalable web applications with React,
 | **Deep Inventory**<br>Multi-Tier Inventory & Requisition System | Vendor inventory, stock requests and approvals, three-tier role-based access control, and account management. <br>*React, TypeScript, Redux Toolkit, Node.js, Express, MongoDB* | **[Live Demo](https://deep-inventory.vercel.app/)**<br>[Source Code](https://github.com/Deep-0210/inventory_management) |
 | **Cortex Chat**<br>AI Chat & Terminal Assistant | Streaming AI chat, zero-dependency Node.js CLI, autonomous tool execution, visual diffs, and saved sessions. <br>*Next.js, Node.js, Google Gemini, OpenAI-compatible APIs, MongoDB* | **[Live Demo](https://deep-cortex-chat.vercel.app/)**<br>[Source Code](https://github.com/Deep-0210/cortex-chat) |
 | **CandiHire**<br>Applicant Tracking & Hiring Platform | Candidate tracking and evaluation, JWT authentication, TOTP two-factor authentication, and email notifications. <br>*React, TypeScript, Redux Toolkit, Node.js, Express, MongoDB* | [Source Code](https://github.com/Deep-0210/CandiHire_New) |
-| **AWS Cloud Practitioner Exam** | Practice questions for AWS cloud services, security, pricing, and architecture. <br>*Next.js, TypeScript, AWS* | [Source Code](https://github.com/Deep-0210/AWS-Cloud-Practitioner-Exam) |
+| **AWS Cloud Practitioner Exam** | Practice questions for AWS cloud services, security, pricing, and architecture. <br>*Next.js, TypeScript, AWS* | **[Live Demo](https://deep-aws-cloud-practitioner.vercel.app/)**<br>[Source Code](https://github.com/Deep-0210/AWS-Cloud-Practitioner-Exam) |
 
 [View my project portfolio](https://deeppatel-dev.vercel.app/projects)
 
