@@ -1,10 +1,10 @@
 # Deep Patel
 
-**Software Engineer at Radixweb · Full-Stack Developer · 3+ years of professional experience**
+**Software Engineer · Full-Stack Developer**
 
 I'm based in Kadi, Gujarat, India. I build scalable web applications with React, Next.js, TypeScript, Node.js, and SQL/MongoDB, with a focus on secure APIs, business workflows, performance, and AI-powered developer tools.
 
-**Open to full-stack software engineering opportunities and project collaborations.**
+**Open to project collaborations.**
 
 [**Portfolio**](https://deeppatel-dev.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/deep-patel-3a85661a1) · [Email](mailto:deep485386@gmail.com) · [Contact](https://deeppatel-dev.vercel.app/contact)
 
@@ -18,20 +18,6 @@ I'm based in Kadi, Gujarat, India. I build scalable web applications with React,
 | **AWS Cloud Practitioner Exam** | Practice questions for AWS cloud services, security, pricing, and architecture. <br>*Next.js, TypeScript, AWS* | [Source Code](https://github.com/Deep-0210/AWS-Cloud-Practitioner-Exam) |
 
 [View my project portfolio](https://deeppatel-dev.vercel.app/projects)
-
-## Professional Experience
-
-**Radixweb** · Ahmedabad, Gujarat, India
-
-| Role | Period |
-| --- | --- |
-| Software Engineer | Mar 2026 – Present |
-| Associate Software Engineer | Aug 2023 – Feb 2026 |
-| Trainee Software Engineer | Feb 2023 – Jul 2023 |
-
-My experience includes enterprise full-stack development, REST API design, database query optimization, responsive UI implementation, and delivering features with cross-functional teams and international clients.
-
-[View detailed experience](https://deeppatel-dev.vercel.app/experience)
 
 ## Technical Skills
 
